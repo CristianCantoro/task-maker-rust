@@ -11,6 +11,7 @@ pub(crate) mod csharp;
 pub(crate) mod javascript;
 pub(crate) mod pascal;
 pub(crate) mod python;
+pub(crate) mod ruby;
 pub(crate) mod rust;
 pub(crate) mod shell;
 
